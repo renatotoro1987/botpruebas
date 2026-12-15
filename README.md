@@ -34,3 +34,7 @@ journalctl -u php-fpm -n 50 --no-pager
 
 systemctl status zabbix-server --no-pager
 
+
+
+
+umask 077 && tar -czpf /root/respaldo_php_zabbix_$(date +%Y%m%d_%H%M%S).tar.gz /etc/php.ini /etc/php.d /etc/php-fpm.conf /etc/php-fpm.d /etc/zabbix
